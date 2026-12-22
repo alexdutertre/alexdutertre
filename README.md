@@ -1,13 +1,7 @@
 # <div align="center">Hey everyone 👋 Welcome to my Github! 🎊</div>
 
-## **My statistics on GitHub**
-<div align="center">
-	<img width="252" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adut24&langs_count=5&theme=codeSTACKr&border_color=ffffff" alt="most used language" />
-	<img width="350" height="200" src="https://github-readme-stats.vercel.app/api?username=adut24&show_icons=true&&theme=codeSTACKr&border_color=ffffff" alt="github stats" />
-</div>
-
 ## **About me**
-Hello! My name is Alexandre Dutertre. I'm a 24 years old student at [Holberton School](https://www.holbertonschool.com) LAVAL in France 🇫🇷. I finished my foundations year on November 4th, 2022 and did a month and a half Full Stack internship with a focus on Back End using Java and Primefaces at the beginning on 2023. I started my specialization year on March 20th, 2023 in AR/VR which will go until on January 5th, 2024.
+Hello! My name is Alexandre Dutertre. I'm a 28 years old Full stack developper using Java (PrimeFaces). I did my studies at [Holberton School](https://www.holbertonschool.com) LAVAL in France 🇫🇷. I finished my foundations year on November 4th, 2022 and did a month and a half Full Stack internship with a focus on Back End using Java and PrimeFaces at the beginning on 2023. I started my specialization year on March 20th, 2023 in AR/VR which ended on January 5th, 2024.
 <br/>
 <details>
 <summary>First year at Holberton</summary>
